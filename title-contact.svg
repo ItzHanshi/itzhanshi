@@ -9,6 +9,6 @@
 <rect x="2" y="4" width="1188" height="70" fill="#fff8f0" stroke="#1a1440" stroke-width="3"/>
 <rect x="600" y="5.5" width="588" height="67" fill="url(#dots)" mask="url(#mk)" opacity=".5"/>
 <g transform="translate(22 14)"><rect width="50" height="50" rx="5" fill="#c8102e"/><rect x="4" y="4" width="42" height="42" rx="3" fill="none" stroke="#fff5ec" stroke-width="1.5"/>
-<text x="25" y="36" text-anchor="middle" class="jp" font-size="28" font-weight="700" fill="#fff5ec">三</text></g>
+<text x="25" y="36" text-anchor="middle" class="jp" font-size="28" font-weight="700" fill="#fff5ec">二</text></g>
 <text x="92" y="50" class="sans" font-size="28" font-weight="900" fill="#1a1440">ME CONTACTER<tspan dx="18" dy="-1" class="jp" font-size="20" font-weight="700" fill="#c8102e">連絡</tspan></text>
 </svg>
