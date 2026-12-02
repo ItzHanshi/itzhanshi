@@ -2,12 +2,6 @@
   <img src="./assets/header.svg" alt="Elias — Développeur Web & Mobile" width="100%" />
 </p>
 
-<img src="./assets/title-about.svg" alt="À propos" width="100%" />
-
-Moi c'est **Elias**, étudiant en 3e année de BUT Informatique (parcours Développement Web & Mobile) à l'IUT Nancy-Charlemagne, et en alternance chez **Batigère**.
-
-Je code surtout des applis web avec Symfony et Node.js, je bricole du mobile avec Flutter, et je mets tout ça dans des conteneurs Docker. En ce moment, je m'intéresse surtout à l'IA et à la sécurité web.
-
 <img src="./assets/title-stack.svg" alt="Stack technique" width="100%" />
 
 <table>
