@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84">
+<defs>
+  <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="2" fill="#1a1440"/></pattern>
+  <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="600" x2="1188" y1="0" y2="0"><stop offset="0" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>
+  <mask id="mk"><rect width="1200" height="84" fill="url(#m)"/></mask>
+  <style>.jp{font-family:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP","Noto Serif CJK SC",serif}.sans{font-family:"Segoe UI",-apple-system,Helvetica,Arial,sans-serif}</style>
+</defs>
+<rect x="6" y="8" width="1188" height="70" fill="#1a1440"/>
+<rect x="2" y="4" width="1188" height="70" fill="#fff8f0" stroke="#1a1440" stroke-width="3"/>
+<rect x="600" y="5.5" width="588" height="67" fill="url(#dots)" mask="url(#mk)" opacity=".5"/>
+<g transform="translate(22 14)"><rect width="50" height="50" rx="5" fill="#c8102e"/><rect x="4" y="4" width="42" height="42" rx="3" fill="none" stroke="#fff5ec" stroke-width="1.5"/>
+<text x="25" y="36" text-anchor="middle" class="jp" font-size="28" font-weight="700" fill="#fff5ec">二</text></g>
+<text x="92" y="50" class="sans" font-size="28" font-weight="900" fill="#1a1440">STACK TECHNIQUE<tspan dx="18" dy="-1" class="jp" font-size="20" font-weight="700" fill="#c8102e">技術</tspan></text>
+</svg>
