@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Elias — Développeur Web & Mobile" width="100%" />
+  <img src="./header.svg" alt="Elias — Développeur Web & Mobile" width="100%" />
 </p>
 
-<img src="./assets/title-stack.svg" alt="Stack technique" width="100%" />
+<img src="./title-stack.svg" alt="Stack technique" width="100%" />
 
 <table>
   <tr>
@@ -23,7 +23,7 @@
   </tr>
 </table>
 
-<img src="./assets/title-contact.svg" alt="Me contacter" width="100%" />
+<img src="./title-contact.svg" alt="Me contacter" width="100%" />
 
 <p>
   <a href="https://www.linkedin.com/in/elias-amach-25a075362">
@@ -32,5 +32,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/footer.svg" alt="ありがとう — merci de ta visite" width="100%" />
+  <img src="./footer.svg" alt="ありがとう — merci de ta visite" width="100%" />
 </p>
