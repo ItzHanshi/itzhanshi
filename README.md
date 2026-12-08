@@ -1,4 +1,6 @@
-# Elias — Web & Mobile Developer
+# Elias
+
+### Web & Mobile Developer
 
 I build web and mobile applications and enjoy learning new technologies.
 
@@ -25,10 +27,10 @@ I build web and mobile applications and enjoy learning new technologies.
 
 ## GitHub Stats
 
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ItzHanshi&show_icons=true&hide_title=true&theme=transparent" alt="Elias's GitHub stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItzHanshi&layout=compact&theme=transparent" alt="Most used languages" height="160" />
-</p>
+[![GitHub followers](https://img.shields.io/github/followers/ItzHanshi?label=Followers&logo=github&style=flat)](https://github.com/ItzHanshi?tab=followers)
+[![Profile repository stars](https://img.shields.io/github/stars/ItzHanshi/itzhanshi?label=Profile%20repo%20stars&logo=github&style=flat)](https://github.com/ItzHanshi/itzhanshi)
+
+[View my contributions and repositories on GitHub](https://github.com/ItzHanshi)
 
 ## Contact
 
